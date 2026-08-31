@@ -1,0 +1,469 @@
+{
+  "generated_at": "2026-08-31T14:44:12",
+  "total_transactions": 60,
+  "total_amount_at_risk": 443950.87,
+  "total_amount_recovered": 311494.95,
+  "recovery_rate_pct": 68.3,
+  "amount_recovery_rate_pct": 70.2,
+  "counts": {
+    "recovered": 41,
+    "escalated": 3,
+    "stopped": 16
+  },
+  "by_failure_reason": {
+    "card_declined": {
+      "total": 8,
+      "recovered": 7
+    },
+    "otp_failed": {
+      "total": 10,
+      "recovered": 7
+    },
+    "mandate_expired": {
+      "total": 6,
+      "recovered": 2
+    },
+    "insufficient_funds": {
+      "total": 16,
+      "recovered": 11
+    },
+    "bank_timeout": {
+      "total": 8,
+      "recovered": 4
+    },
+    "bank_server_down": {
+      "total": 4,
+      "recovered": 4
+    },
+    "network_error": {
+      "total": 7,
+      "recovered": 5
+    },
+    "wrong_upi_pin": {
+      "total": 1,
+      "recovered": 1
+    }
+  },
+  "transactions": [
+    {
+      "transaction_id": "txn_1001",
+      "amount": 1803.52,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 1803.52
+    },
+    {
+      "transaction_id": "txn_1002",
+      "amount": 10451.21,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 10451.21
+    },
+    {
+      "transaction_id": "txn_1003",
+      "amount": 11681.42,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1004",
+      "amount": 4536.64,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 4536.64
+    },
+    {
+      "transaction_id": "txn_1005",
+      "amount": 9345.6,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 9345.6
+    },
+    {
+      "transaction_id": "txn_1006",
+      "amount": 6536.88,
+      "status": "escalated",
+      "reason": "human_escalation",
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1007",
+      "amount": 5696.39,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1008",
+      "amount": 5341.04,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 5341.04
+    },
+    {
+      "transaction_id": "txn_1009",
+      "amount": 11371.35,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1010",
+      "amount": 4575.03,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1011",
+      "amount": 4065.58,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 4065.58
+    },
+    {
+      "transaction_id": "txn_1012",
+      "amount": 8789.55,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 8789.55
+    },
+    {
+      "transaction_id": "txn_1013",
+      "amount": 6671.35,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 6671.35
+    },
+    {
+      "transaction_id": "txn_1014",
+      "amount": 11945.76,
+      "status": "stopped",
+      "reason": "opted_out",
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1015",
+      "amount": 2352.03,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 2352.03
+    },
+    {
+      "transaction_id": "txn_1016",
+      "amount": 8109.53,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 8109.53
+    },
+    {
+      "transaction_id": "txn_1017",
+      "amount": 10029.88,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 10029.88
+    },
+    {
+      "transaction_id": "txn_1018",
+      "amount": 18124.94,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 18124.94
+    },
+    {
+      "transaction_id": "txn_1019",
+      "amount": 22428.34,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 22428.34
+    },
+    {
+      "transaction_id": "txn_1020",
+      "amount": 6784.62,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 6784.62
+    },
+    {
+      "transaction_id": "txn_1021",
+      "amount": 9826.55,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 9826.55
+    },
+    {
+      "transaction_id": "txn_1022",
+      "amount": 11649.25,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 11649.25
+    },
+    {
+      "transaction_id": "txn_1023",
+      "amount": 6530.66,
+      "status": "stopped",
+      "reason": "opted_out",
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1024",
+      "amount": 4642.87,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1025",
+      "amount": 9555.76,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 9555.76
+    },
+    {
+      "transaction_id": "txn_1026",
+      "amount": 12117.7,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 12117.7
+    },
+    {
+      "transaction_id": "txn_1027",
+      "amount": 1588.1,
+      "status": "stopped",
+      "reason": "opted_out",
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1028",
+      "amount": 12677.2,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 12677.2
+    },
+    {
+      "transaction_id": "txn_1029",
+      "amount": 5128.7,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 5128.7
+    },
+    {
+      "transaction_id": "txn_1030",
+      "amount": 493.94,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 493.94
+    },
+    {
+      "transaction_id": "txn_1031",
+      "amount": 2658.17,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 2658.17
+    },
+    {
+      "transaction_id": "txn_1032",
+      "amount": 1955.73,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 1955.73
+    },
+    {
+      "transaction_id": "txn_1033",
+      "amount": 7166.36,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 7166.36
+    },
+    {
+      "transaction_id": "txn_1034",
+      "amount": 11535.33,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 11535.33
+    },
+    {
+      "transaction_id": "txn_1035",
+      "amount": 10597.33,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 10597.33
+    },
+    {
+      "transaction_id": "txn_1036",
+      "amount": 2414.02,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 2414.02
+    },
+    {
+      "transaction_id": "txn_1037",
+      "amount": 5192.22,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1038",
+      "amount": 7136.6,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 7136.6
+    },
+    {
+      "transaction_id": "txn_1039",
+      "amount": 1365.66,
+      "status": "escalated",
+      "reason": "human_escalation",
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1040",
+      "amount": 3750.45,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1041",
+      "amount": 19281.96,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1042",
+      "amount": 3500.21,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 3500.21
+    },
+    {
+      "transaction_id": "txn_1043",
+      "amount": 11066.13,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1044",
+      "amount": 8140.44,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 8140.44
+    },
+    {
+      "transaction_id": "txn_1045",
+      "amount": 3954.54,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 3954.54
+    },
+    {
+      "transaction_id": "txn_1046",
+      "amount": 14405.67,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 14405.67
+    },
+    {
+      "transaction_id": "txn_1047",
+      "amount": 312.04,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 312.04
+    },
+    {
+      "transaction_id": "txn_1048",
+      "amount": 16186.31,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 16186.31
+    },
+    {
+      "transaction_id": "txn_1049",
+      "amount": 6690.22,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 6690.22
+    },
+    {
+      "transaction_id": "txn_1050",
+      "amount": 11589.44,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 11589.44
+    },
+    {
+      "transaction_id": "txn_1051",
+      "amount": 10250.24,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 10250.24
+    },
+    {
+      "transaction_id": "txn_1052",
+      "amount": 493.02,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 493.02
+    },
+    {
+      "transaction_id": "txn_1053",
+      "amount": 2901.43,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1054",
+      "amount": 4708.62,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 4708.62
+    },
+    {
+      "transaction_id": "txn_1055",
+      "amount": 9342.53,
+      "status": "stopped",
+      "reason": "opted_out",
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1056",
+      "amount": 2529.42,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 2529.42
+    },
+    {
+      "transaction_id": "txn_1057",
+      "amount": 3306.21,
+      "status": "escalated",
+      "reason": "human_escalation",
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1058",
+      "amount": 4988.31,
+      "status": "recovered",
+      "reason": null,
+      "amount_recovered": 4988.31
+    },
+    {
+      "transaction_id": "txn_1059",
+      "amount": 11277.78,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    },
+    {
+      "transaction_id": "txn_1060",
+      "amount": 403.09,
+      "status": "stopped",
+      "reason": null,
+      "amount_recovered": 0.0
+    }
+  ]
+}

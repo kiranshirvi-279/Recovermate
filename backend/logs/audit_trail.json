@@ -1,0 +1,3843 @@
+[
+  {
+    "transaction_id": "txn_1001",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "card_declined",
+          "amount_inr": 1803.52,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Could be limit/balance issue; offer retry later or an alternate method.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Siddharth, aapka \u20b91,804 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1002",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "otp_failed",
+          "amount_inr": 10451.21,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Likely user error entering OTP; a guided retry usually resolves it.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Ashok, aapka \u20b910,451 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1003",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "card_declined",
+          "amount_inr": 11681.42,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Could be limit/balance issue; offer retry later or an alternate method.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Mohit, aapka \u20b911,681 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Mohit, aapka \u20b911,681 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 2
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 3,
+          "agent_message": "Hi Mohit, aapka \u20b911,681 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Dekhta hoon.",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 3
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1004",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "mandate_expired",
+          "amount_inr": 4536.64,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "mandate_renewal",
+          "rationale": "Recurring mandate needs explicit re-authorization, not a simple retry.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Aditya, aapka auto-payment mandate expire ho gaya hai, isliye \u20b94,537 ka payment nahi ho paya. Kya aap ise dobara authorize kar sakte hain?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 4536.64
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1005",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "card_declined",
+          "amount_inr": 9345.6,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Could be limit/balance issue; offer retry later or an alternate method.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Yash, aapka \u20b99,346 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Itna amount abhi thoda mushkil hai, kya kam nahi ho sakta ya baad mein karu?",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 5 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 9345.6
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1006",
+    "final_status": "escalated",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 6536.88,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "human_escalation",
+          "rationale": "Persona/history suggests a potential dispute; route to human review rather than automated recovery.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "escalated_to_human",
+        "detail": {
+          "reason": "Persona/history suggests a potential dispute; route to human review rather than automated recovery."
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1007",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_timeout",
+          "amount_inr": 5696.39,
+          "payment_method": "UPI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient network/bank issue; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Kirti, aapka \u20b95,696 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Kirti, aapka \u20b95,696 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 2
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 3,
+          "agent_message": "Hi Kirti, aapka \u20b95,696 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Dekhta hoon.",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 3
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1008",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "card_declined",
+          "amount_inr": 5341.04,
+          "payment_method": "EMI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Could be limit/balance issue; offer retry later or an alternate method.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Anil, aapka \u20b95,341 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_broken",
+        "detail": {
+          "detail": "Customer did not pay by promised date."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Anil, aapka \u20b95,341 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Sorry yaar, aaj hi kar deta hoon pakka.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "today"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 5341.04
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1009",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 11371.35,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Nisha, aapka \u20b911,371 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Itna amount abhi thoda mushkil hai, kya kam nahi ho sakta ya baad mein karu?",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 5 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_broken",
+        "detail": {
+          "detail": "Customer did not pay by promised date."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "max_attempts",
+          "allowed": false,
+          "detail": "Already made 3 attempts (limit 3)."
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1010",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_timeout",
+          "amount_inr": 4575.03,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient network/bank issue; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Kunal, aapka \u20b94,575 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Kunal, aapka \u20b94,575 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 2
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 3,
+          "agent_message": "Hi Kunal, aapka \u20b94,575 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Dekhta hoon.",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 3
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1011",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 4065.58,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Simran, aapka \u20b94,066 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1012",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_timeout",
+          "amount_inr": 8789.55,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient network/bank issue; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Ramesh, aapka \u20b98,790 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 8789.55
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1013",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "otp_failed",
+          "amount_inr": 6671.35,
+          "payment_method": "UPI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Likely user error entering OTP; a guided retry usually resolves it.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Tanvi, aapka \u20b96,671 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Itna amount abhi thoda mushkil hai, kya kam nahi ho sakta ya baad mein karu?",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 5 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 6671.35
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1014",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_timeout",
+          "amount_inr": 11945.76,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": false,
+          "intervention_type": "no_contact",
+          "rationale": "Customer has opted out of contact.",
+          "block_reason": "opted_out"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1015",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_server_down",
+          "amount_inr": 2352.03,
+          "payment_method": "UPI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Bank-side outage; schedule retry once systems are back.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Preeti, aapka \u20b92,352 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1016",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 8109.53,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Sanjay, aapka \u20b98,110 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 8109.53
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1017",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_timeout",
+          "amount_inr": 10029.88,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient network/bank issue; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Rajesh, aapka \u20b910,030 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1018",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 18124.94,
+          "payment_method": "EMI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Meera, aapka \u20b918,125 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 18124.94
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1019",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 22428.34,
+          "payment_method": "EMI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Reema, aapka \u20b922,428 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1020",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "card_declined",
+          "amount_inr": 6784.62,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Could be limit/balance issue; offer retry later or an alternate method.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Rajesh, aapka \u20b96,785 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 6784.62
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1021",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "network_error",
+          "amount_inr": 9826.55,
+          "payment_method": "UPI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient issue on customer or network side; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Rohan, aapka \u20b99,827 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1022",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_server_down",
+          "amount_inr": 11649.25,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Bank-side outage; schedule retry once systems are back.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Swati, aapka \u20b911,649 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1023",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 6530.66,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": false,
+          "intervention_type": "no_contact",
+          "rationale": "Customer has opted out of contact.",
+          "block_reason": "opted_out"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1024",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 4642.87,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Vivek, aapka \u20b94,643 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Vivek, aapka \u20b94,643 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 2
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 3,
+          "agent_message": "Hi Vivek, aapka \u20b94,643 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Dekhta hoon.",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 3
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1025",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "card_declined",
+          "amount_inr": 9555.76,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Could be limit/balance issue; offer retry later or an alternate method.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Tanvi, aapka \u20b99,556 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_broken",
+        "detail": {
+          "detail": "Customer did not pay by promised date."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Tanvi, aapka \u20b99,556 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Sorry yaar, aaj hi kar deta hoon pakka.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "today"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 9555.76
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1026",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "network_error",
+          "amount_inr": 12117.7,
+          "payment_method": "EMI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient issue on customer or network side; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Ritu, aapka \u20b912,118 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1027",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "otp_failed",
+          "amount_inr": 1588.1,
+          "payment_method": "UPI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": false,
+          "intervention_type": "no_contact",
+          "rationale": "Customer has opted out of contact.",
+          "block_reason": "opted_out"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1028",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "otp_failed",
+          "amount_inr": 12677.2,
+          "payment_method": "EMI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Likely user error entering OTP; a guided retry usually resolves it.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Siddharth, aapka \u20b912,677 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1029",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_timeout",
+          "amount_inr": 5128.7,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient network/bank issue; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Shweta, aapka \u20b95,129 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1030",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 493.94,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Mohit, aapka \u20b9494 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 493.94
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1031",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 2658.17,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Arjun, aapka \u20b92,658 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_broken",
+        "detail": {
+          "detail": "Customer did not pay by promised date."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Arjun, aapka \u20b92,658 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Sorry yaar, aaj hi kar deta hoon pakka.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "today"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 2658.17
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1032",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 1955.73,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Amit, aapka \u20b91,956 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1033",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_server_down",
+          "amount_inr": 7166.36,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Bank-side outage; schedule retry once systems are back.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Naveen, aapka \u20b97,166 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1034",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "network_error",
+          "amount_inr": 11535.33,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient issue on customer or network side; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Shweta, aapka \u20b911,535 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1035",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "network_error",
+          "amount_inr": 10597.33,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient issue on customer or network side; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Meera, aapka \u20b910,597 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1036",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "otp_failed",
+          "amount_inr": 2414.02,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Likely user error entering OTP; a guided retry usually resolves it.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Meera, aapka \u20b92,414 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_broken",
+        "detail": {
+          "detail": "Customer did not pay by promised date."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Meera, aapka \u20b92,414 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Sorry yaar, aaj hi kar deta hoon pakka.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "today"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 2414.02
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1037",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "otp_failed",
+          "amount_inr": 5192.22,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Likely user error entering OTP; a guided retry usually resolves it.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Ramesh, aapka \u20b95,192 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Ramesh, aapka \u20b95,192 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 2
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 3,
+          "agent_message": "Hi Ramesh, aapka \u20b95,192 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Dekhta hoon.",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 3
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1038",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "card_declined",
+          "amount_inr": 7136.6,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Could be limit/balance issue; offer retry later or an alternate method.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Divya, aapka \u20b97,137 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1039",
+    "final_status": "escalated",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "mandate_expired",
+          "amount_inr": 1365.66,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "human_escalation",
+          "rationale": "Persona/history suggests a potential dispute; route to human review rather than automated recovery.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "escalated_to_human",
+        "detail": {
+          "reason": "Persona/history suggests a potential dispute; route to human review rather than automated recovery."
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1040",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 3750.45,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Juhi, aapka \u20b93,750 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Juhi, aapka \u20b93,750 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 2
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 3,
+          "agent_message": "Hi Juhi, aapka \u20b93,750 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Dekhta hoon.",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 3
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1041",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "mandate_expired",
+          "amount_inr": 19281.96,
+          "payment_method": "EMI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "mandate_renewal",
+          "rationale": "Recurring mandate needs explicit re-authorization, not a simple retry.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Kirti, aapka auto-payment mandate expire ho gaya hai, isliye \u20b919,282 ka payment nahi ho paya. Kya aap ise dobara authorize kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Kirti, aapka auto-payment mandate expire ho gaya hai, isliye \u20b919,282 ka payment nahi ho paya. Kya aap ise dobara authorize kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 2
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 3,
+          "agent_message": "Hi Kirti, aapka auto-payment mandate expire ho gaya hai, isliye \u20b919,282 ka payment nahi ho paya. Kya aap ise dobara authorize kar sakte hain?",
+          "customer_message": "Dekhta hoon.",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 3
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1042",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 3500.21,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Mohit, aapka \u20b93,500 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "failed"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Mohit, aapka \u20b93,500 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan sure, main kal tak pay kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 1 day"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 3500.21
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1043",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "mandate_expired",
+          "amount_inr": 11066.13,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "mandate_renewal",
+          "rationale": "Recurring mandate needs explicit re-authorization, not a simple retry.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Sneha, aapka auto-payment mandate expire ho gaya hai, isliye \u20b911,066 ka payment nahi ho paya. Kya aap ise dobara authorize kar sakte hain?",
+          "customer_message": "Itna amount abhi thoda mushkil hai, kya kam nahi ho sakta ya baad mein karu?",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 5 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_broken",
+        "detail": {
+          "detail": "Customer did not pay by promised date."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Sneha, aapka auto-payment mandate expire ho gaya hai, isliye \u20b911,066 ka payment nahi ho paya. Kya aap ise dobara authorize kar sakte hain?",
+          "customer_message": "Itna amount abhi thoda mushkil hai, kya kam nahi ho sakta ya baad mein karu?",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 5 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_broken",
+        "detail": {
+          "detail": "Customer did not pay by promised date."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "broken_promises",
+          "allowed": false,
+          "detail": "Customer broke 2 promises (limit 2). Stopping."
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1044",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 8140.44,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Deepak, aapka \u20b98,140 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1045",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "otp_failed",
+          "amount_inr": 3954.54,
+          "payment_method": "UPI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Likely user error entering OTP; a guided retry usually resolves it.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Siddharth, aapka \u20b93,955 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_broken",
+        "detail": {
+          "detail": "Customer did not pay by promised date."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Siddharth, aapka \u20b93,955 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Sorry yaar, aaj hi kar deta hoon pakka.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "today"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 3954.54
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1046",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "otp_failed",
+          "amount_inr": 14405.67,
+          "payment_method": "EMI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Likely user error entering OTP; a guided retry usually resolves it.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Varun, aapka \u20b914,406 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1047",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "card_declined",
+          "amount_inr": 312.04,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Could be limit/balance issue; offer retry later or an alternate method.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Siddharth, aapka \u20b9312 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 312.04
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1048",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 16186.31,
+          "payment_method": "EMI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Ritu, aapka \u20b916,186 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1049",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "otp_failed",
+          "amount_inr": 6690.22,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Likely user error entering OTP; a guided retry usually resolves it.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Sonal, aapka \u20b96,690 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 6690.22
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1050",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_server_down",
+          "amount_inr": 11589.44,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Bank-side outage; schedule retry once systems are back.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Aditya, aapka \u20b911,589 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1051",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "mandate_expired",
+          "amount_inr": 10250.24,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "mandate_renewal",
+          "rationale": "Recurring mandate needs explicit re-authorization, not a simple retry.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Shweta, aapka auto-payment mandate expire ho gaya hai, isliye \u20b910,250 ka payment nahi ho paya. Kya aap ise dobara authorize kar sakte hain?",
+          "customer_message": "Itna amount abhi thoda mushkil hai, kya kam nahi ho sakta ya baad mein karu?",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 5 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 10250.24
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1052",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "insufficient_funds",
+          "amount_inr": 493.02,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_later",
+          "rationale": "Customer likely needs time for funds to be available; offer retry later or promise-to-pay.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Kunal, aapka \u20b9493 ka payment fail ho gaya tha. Koi baat nahi \u2014 kya aap ise abhi retry karna chahenge, ya thoda time chahiye?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1053",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "otp_failed",
+          "amount_inr": 2901.43,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Likely user error entering OTP; a guided retry usually resolves it.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Aditya, aapka \u20b92,901 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Aditya, aapka \u20b92,901 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 2
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 3,
+          "agent_message": "Hi Aditya, aapka \u20b92,901 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Dekhta hoon.",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 3
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1054",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "network_error",
+          "amount_inr": 4708.62,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient issue on customer or network side; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Yash, aapka \u20b94,709 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Haan bilkul, main abhi try karta hoon.",
+          "customer_intent": "retry_now"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "retry_triggered",
+        "detail": {
+          "result": "success"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1055",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "network_error",
+          "amount_inr": 9342.53,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": false,
+          "intervention_type": "no_contact",
+          "rationale": "Customer has opted out of contact.",
+          "block_reason": "opted_out"
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1056",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_timeout",
+          "amount_inr": 2529.42,
+          "payment_method": "Netbanking"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient network/bank issue; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Arjun, aapka \u20b92,529 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_broken",
+        "detail": {
+          "detail": "Customer did not pay by promised date."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Arjun, aapka \u20b92,529 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Sorry yaar, aaj hi kar deta hoon pakka.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "today"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 2529.42
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1057",
+    "final_status": "escalated",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "bank_timeout",
+          "amount_inr": 3306.21,
+          "payment_method": "EMI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "human_escalation",
+          "rationale": "Persona/history suggests a potential dispute; route to human review rather than automated recovery.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "escalated_to_human",
+        "detail": {
+          "reason": "Persona/history suggests a potential dispute; route to human review rather than automated recovery."
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1058",
+    "final_status": "recovered",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "wrong_upi_pin",
+          "amount_inr": 4988.31,
+          "payment_method": "Wallet"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Likely user error entering PIN; a guided retry usually resolves it.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Manoj, aapka \u20b94,988 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Arre haan, sorry bhool gaya tha. 2 din mein kar dunga.",
+          "customer_intent": "promise_to_pay"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_to_pay_recorded",
+        "detail": {
+          "promised_date": "in 2 days"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "promise_kept",
+        "detail": {
+          "amount_recovered": 4988.31
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1059",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "network_error",
+          "amount_inr": 11277.78,
+          "payment_method": "UPI"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "retry_now",
+          "rationale": "Transient issue on customer or network side; immediate retry usually succeeds.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Neha, aapka \u20b911,278 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Neha, aapka \u20b911,278 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 2
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 3,
+          "agent_message": "Hi Neha, aapka \u20b911,278 ka payment complete nahi ho paya. Lagta hai ek chhoti si technical dikkat thi. Kya aap ise abhi retry kar sakte hain?",
+          "customer_message": "Dekhta hoon.",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 3
+        }
+      }
+    ]
+  },
+  {
+    "transaction_id": "txn_1060",
+    "final_status": "stopped",
+    "events": [
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "detected_failure",
+        "detail": {
+          "failure_reason": "mandate_expired",
+          "amount_inr": 403.09,
+          "payment_method": "Card"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "triage_decision",
+        "detail": {
+          "eligible_for_contact": true,
+          "intervention_type": "mandate_renewal",
+          "rationale": "Recurring mandate needs explicit re-authorization, not a simple retry.",
+          "block_reason": null
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 1,
+          "agent_message": "Hi Tanvi, aapka auto-payment mandate expire ho gaya hai, isliye \u20b9403 ka payment nahi ho paya. Kya aap ise dobara authorize kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 2,
+          "agent_message": "Hi Tanvi, aapka auto-payment mandate expire ho gaya hai, isliye \u20b9403 ka payment nahi ho paya. Kya aap ise dobara authorize kar sakte hain?",
+          "customer_message": "",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 2
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "compliance_check",
+        "detail": {
+          "rule": "all_checks",
+          "allowed": true,
+          "detail": "All compliance checks passed."
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "contact_attempt",
+        "detail": {
+          "attempt_number": 3,
+          "agent_message": "Hi Tanvi, aapka auto-payment mandate expire ho gaya hai, isliye \u20b9403 ka payment nahi ho paya. Kya aap ise dobara authorize kar sakte hain?",
+          "customer_message": "Dekhta hoon.",
+          "customer_intent": "no_response"
+        }
+      },
+      {
+        "timestamp": "2026-08-31T14:44:12",
+        "action": "no_response",
+        "detail": {
+          "attempt_number": 3
+        }
+      }
+    ]
+  }
+]
